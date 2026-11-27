@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "LibraryApplication",
+            "request": "launch",
+            "mainClass": "com.api.library.LibraryApplication",
+            "projectName": "library"
+        }
+    ]
+}
